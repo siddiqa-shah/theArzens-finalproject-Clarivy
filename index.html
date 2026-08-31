@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clarivy</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body >
+
+      <header >
+            <img src="calrify-new-removebg-preview.png" alt="" height="150px" width="150px" id="logo" >
+             <button id="headerbutton">How this works?</button>
+      </header>
+       <section id="section-one">
+             <div id="hero-left">
+                    <p id="banner-h">
+                    <span></span>
+                    AI MEDIA CHECKER · DIGITAL SAFETY SUPPORT
+                    </p>
+                
+                    <h1 id="banner-h1">See Clearly, Stay Safely</h1>
+                    <h1 id="banner-h1-second">Know what you’re looking at.</h1>
+                    <p id="banner-p"><b> Clarivy helps you review suspicious images, understand possible AI signals,<br> and take a calmer next step.</b></p>
+                    <div id="banner-div-span"><span id="banner-span"></span><p>💗</p></div>
+                    <button id="banner-btn">check an image</button><button id="banner-btn1">How clarivy works</button>
+                    <p id="banner-p1"><b>image stays private in this browser. Clarivy offers guidance—not a final verdict.</b></p>
+                     <div id="cards" >
+
+                                    <div id="card1">
+                                        <img src="img=screening.png" alt="">
+                                        <h3>Image Screening </h3>
+                                        <span></span>
+                                        <p>Check the visual signals in an uploaded image.</p>
+
+                                    </div>
+
+                                     <div id="card2">
+                                         <img src="result-note-img.png" alt="">
+                                          <h3>Result Notes</h3>
+                                         <span></span>
+                                          <p>Understand the result in simple language.</p>
+                                        
+                                    </div> 
+                                    <div id="card3">
+                                        <img src="support-kit.png" alt="">
+                                        <h3>Support Kit</h3>
+                                        <span></span>
+                                        <p>Get safe reporting and next-step guidance.</p>
+                                    
+                                    </div>
+                    </div>
+            </div>
+            <div id="hero-right">
+                <img src="pasted_file_lPX4Tu_image.png" alt="">
+            </div>
+
+        </section>
+       
+
+
+        <section class="clarivy-process-section" id="check-image">
+              
+                    <span class="background-number number-one">01</span>
+                    <span class="background-number number-two">02</span>
+                    <span class="background-number number-three">03</span>
+                    <span class="sparkle sparkle-one">✦</span>
+                    <span class="sparkle sparkle-two">✦</span>
+
+                    <div class="process-left">
+                        <p class="section-eyebrow">HOW CLARIVY WORKS</p>
+                        <h2>A clearer path,<br>one step at a time.</h2>
+
+                        <div class="process-timeline">
+                        <article class="process-step">
+                            <div class="step-number">01</div>
+                            <div class="step-copy">
+                            <h3>Upload your image</h3>
+                            <p>Add the image you are unsure about. Clarivy checks it privately in your browser.</p>
+                            </div>
+                        </article>
+
+                        <article class="process-step">
+                            <div class="step-number">02</div>
+                            <div class="step-copy">
+                            <h3>Review the signals</h3>
+                            <p>Read simple visual notes and understand which details deserve a closer look.</p>
+                            </div>
+                        </article>
+
+                        <article class="process-step last-step">
+                            <div class="step-number">03</div>
+                            <div class="step-copy">
+                            <h3>Receive your support kit</h3>
+                            <p>Get calm guidance and next steps before you decide what to do.</p>
+                            </div>
+                        </article>
+                        </div>
+                    </div>
+
+                    <div class="process-right">
+                        <div class="report-peek">
+                        <i class="fa-solid fa-sparkles"></i>
+                        <span>CLARIVY NOTE</span>
+                        <div class="report-line line-blue"></div>
+                        <div class="report-line line-lavender"></div>
+                        <div class="report-chip">PRIVATE</div>
+                        </div>
+
+                         <div class="upload-workspace">
+                        <div class="upload-dropzone">
+                            <div class="upload-icon">
+                            <i class="fa-regular fa-image"></i>
+                            <i class="fa-solid fa-cloud cloud-icon"></i>
+                            <span class="icon-sparkle">✦</span>
+                            </div>
+
+                            <h3>Drop your image here</h3>
+                            <p>PNG, JPG or WebP · Max 8 MB</p>
+
+                            <input id="clarivy-upload" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+                            <label for="clarivy-upload" class="upload-button">Upload an image</label>
+                        </div>
+
+                        <p id="upload-status" class="clarivy-upload-status" aria-live="polite"></p>
+
+                        <div id="upload-preview" class="clarivy-upload-preview" hidden>
+                            <img id="upload-preview-image" alt="Selected image preview">
+                            <div class="upload-preview-copy">
+                            <strong id="upload-preview-name"></strong>
+                            <span id="upload-preview-size"></span>
+                            </div>
+                            <div class="upload-preview-actions">
+                            <button id="remove-upload" type="button">Remove</button>
+                            <button id="analyze-upload" type="button" disabled>Review image</button>
+                            </div>
+                        </div>
+
+                        <div class="privacy-note">
+                            <div class="privacy-icon"><i class="fa-solid fa-lock"></i></div>
+                            <p><strong>Your privacy matters.</strong><br>Images are used only for the current review and are not saved by this beginner prototype.</p>
+                        </div>
+                        </div>
+                </div>
+
+
+        </section>
+
+
+        <section class="clarivy-report-section" id="report-preview">
+                <div class="report-content-left">
+                    <p class="report-eyebrow">YOUR CLARIVY SUMMARY</p>
+                    <h2>Clear notes.<br>Calmer next steps..</h2>
+                    <p class="report-intro">Clarivy turns complex checks into clear, compassionate notes—so you can understand what matters and take confident next steps.</p>
+
+                    <div class="report-benefits">
+                    <article class="benefit-item">
+                        <div class="benefit-icon benefit-rose"><i class="fa-solid fa-magnifying-glass"></i></div>
+                        <div>
+                        <h3>Screening result</h3>
+                        <p>See how the image was evaluated at a glance.</p>
+                        </div>
+                    </article>
+
+                    <article class="benefit-item">
+                        <div class="benefit-icon benefit-lavender"><i class="fa-regular fa-clipboard"></i></div>
+                        <div>
+                        <h3>Result notes</h3>
+                                        <p>Understand what was observed and why.</p>
+                        </div>
+                    </article>
+
+                    <article class="benefit-item">
+                        <div class="benefit-icon benefit-blue"><i class="fa-solid fa-briefcase"></i><span class="tiny-heart">♡</span></div>
+                        <div>
+                        <h3>Support kit</h3>
+                        <p>Get practical guidance and trusted resources.</p>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+
+                <div class="report-content-right">
+                    <div class="back-report-sheet"></div>
+
+                    <div class="report-preview-card">
+                    <header class="preview-card-header">
+                        <div class="sample-thumbnail">
+                        <img src="pasted_file_W2hgzs_image.png" alt="Example image thumbnail">
+                        </div>
+                    <div class="summary-title">
+                      <p class="summary-heading">IMAGE CHECK SUMMARY</p>
+
+                    
+
+                      <span class="care-pill">
+                        <i class="fa-regular fa-heart"></i> REVIEW WITH CARE
+                      </span>
+                    </div>
+
+                    </header>
+
+        <div class="preview-divider"></div>
+
+
+        <div class="technical-score-cards" aria-label="Technical score summary">
+                    <article class="technical-score-card quality-score-card">
+                      <div class="technical-score-icon">✓</div>
+                      <div class="technical-score-copy">
+                        <span class="technical-score-label">Technical quality</span>
+                        <strong id="technical-quality-score">—/100</strong>
+                        <small>Higher means fewer technical limitations.</small>
+                      </div>
+                    </article>
+
+                    <article class="technical-score-card limitation-score-card">
+                      <div class="technical-score-icon">!</div>
+                      <div class="technical-score-copy">
+                        <span class="technical-score-label">Technical limitations</span>
+                        <strong id="technical-limitation-score">—/100</strong>
+                        <small>Lower means fewer technical limitations.</small>
+                      </div>
+                    </article>
+                  </div>
+
+
+
+        <div class="report-rows">
+
+                    <article class="report-row row-rose">
+                <div class="row-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="row-copy">
+                    <h3 id="signal-one-value">Image dimensions</h3>
+                    <p id="signal-one-detail">Your image details will appear here.</p>
+                </div>
+                <div class="progress-track"><span id="signal-one-progress" class="progress-fill fill-rose"></span></div>
+                </article>
+
+                <article class="report-row row-lavender">
+                <div class="row-icon"><i class="fa-regular fa-clipboard"></i></div>
+                <div class="row-copy">
+                    <h3 id="signal-two-value">File format and size</h3>
+                    <p id="signal-two-detail">Your image details will appear here.</p>
+                </div>
+                <div class="progress-track"><span id="signal-two-progress" class="progress-fill fill-lavender"></span></div>
+                </article>
+
+                <article class="report-row row-blue">
+                <div class="row-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="row-copy">
+                    <h3 id="signal-three-value">Metadata availability</h3>
+                    <p id="signal-three-detail">Your image details will appear here.</p>
+                </div>
+                <div class="progress-track"><span id="signal-three-progress" class="progress-fill fill-blue"></span></div>
+       </article>
+
+        </div>
+
+        <div class="preview-divider bottom-divider"></div>
+        <a class="full-report-button" href="#check-image">View full report <span>→</span></a>
+
+        </div>
+        </div>
+</section>
+
+
+<section id="fourth-section">
+                    <div id="fourthsection-headings">
+                            <p id="fourth-eyebrow">YOUR NEXT STEP</p>
+                            <h3>Support that stays with you</h3>
+                            <p id="fourth-p">Clarivy gives you the tool and guidance to take actions with <br> confidence at your place,in your way</p>
+                    </div>
+                    <div id="fourth-cards">
+                        <div id="leftcards-fourth">
+                                <div id="fourth-leftcard">
+                                        <div>01</div>
+                                        <h4>Save the details</h4>
+                                         <p>keep the image, date, link and <br> screenshots together.</p>
+                                            <button id="evidence-btn" type="button">
+                                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                    <rect x="6" y="5" width="12" height="16" rx="2"></rect>
+                                                    <rect x="9" y="2.5" width="6" height="4" rx="1"></rect>
+                                                    <path d="M9.5 11.5l1.6 1.6 3-3.3"></path>
+                                                    <path d="M9.5 16h5"></path>
+                                                </svg>
+                                                Evidence checklist
+                                            </button>
+                                </div>
+                                <div id="left-img"><img src="folder-icon.png" alt=""></div>
+                        </div>
+                            <div id="fourth-rightcards">
+                                    <div class="right-card" id="upper-card">
+                                          <div class="fourth-rightimg"><img src="protect-report.png" alt=""></div>
+                                          <div class="rightcard-text">
+                                                <div>02</div>
+                                                <h4>Prepare your report</h4>
+                                                <p>Start with a clean, editable reporting message</p>
+                                          </div>
+
+                                    </div>
+                                    <div class="right-card" id="lower-card">
+                                            <div class="fourth-rightimg"><img src="protect-peace.png" alt=""></div>
+                                            <div class="rightcard-text"> 
+                                                <div>03</div>
+                                                <h4>Protect your peace</h4>
+                                                <p>Find safer next step for your account and privacy</p>
+                                            </div>
+                                    </div>
+                            </div>
+                    </div>
+                    <button id="fourth-btn">Explore the support kit →</button>
+ </section>
+
+ <section class="care-orbit-section" id="clarivy-promise">
+                      <div class="care-copy">
+                        <p class="orbit-eyebrow">THE CLARIVY PROMISE</p>
+                        <h2>Your peace is<br>part of the design.</h2>
+                        <p class="orbit-intro">
+                          Clarivy is made to give you more clarity, privacy, and support when you need it most.
+                        </p>
+                        <p class="orbit-mini-copy">
+                          Thoughtful choices. Clear boundaries.<br>Care that stays with you.
+                </p>
+                <a class="approach-link" href="#privacy-details">See our approach <span>→</span></a>
+              </div>
+
+              <div class="orbit-side">
+                <div class="orbit-area" aria-label="Clarivy promise options">
+
+                  <div class="orbit-ring ring-one"></div>
+                  <div class="orbit-ring ring-two"></div>
+                  <span class="orbit-dot dot-one"></span>
+                  <span class="orbit-dot dot-two"></span>
+                  <span class="orbit-dot dot-three"></span>
+
+
+                        <div class="orbit-hub" aria-label="Clarivy">
+                          <span class="hub-flower">✦</span>
+                          <strong>CLARIVY</strong>
+                          <small>Your safety space</small>
+                        </div>
+
+                      
+                        <button class="promise-circle private-circle active" type="button" data-promise="private" aria-pressed="true">
+                          <i class="fa-solid fa-lock"></i>
+                          <span>Private by<br>default</span>
+                        </button>
+
+                        <button class="promise-circle guidance-circle" type="button" data-promise="guidance" aria-pressed="false">
+                          <i class="fa-regular fa-eye"></i>
+                          <span>Guidance,<br>not judgement</span>
+                        </button>
+
+                        <button class="promise-circle support-circle" type="button" data-promise="support" aria-pressed="false">
+                          <i class="fa-regular fa-heart"></i>
+                          <span>Support first</span>
+                        </button>
+                      </div>
+
+    
+                    <div class="promise-detail-panel private-detail" id="privacy-details" aria-live="polite">
+                      <div class="detail-icon"><i class="fa-solid fa-lock"></i></div>
+                      <div>
+                        <p class="detail-label">PRIVATE BY DEFAULT</p>
+                        <h3>Your image, your control.</h3>
+                        <p id="detail-text">Clarivy keeps checks in your browser whenever possible and does not ask you to share more than is needed.</p>
+                      </div>
+                    </div>
+                  </div>
+</section>
+
+
+
+
+
+
+
+<section class="clarivy-faq-section" id="faq">
+
+  <span class="faq-sparkle sparkle-pink sparkle-one">✦</span>
+  <span class="faq-sparkle sparkle-purple sparkle-two">✦</span>
+  <span class="faq-sparkle sparkle-pink sparkle-three">✦</span>
+  <span class="faq-dot dot-pink"></span>
+  <span class="faq-dot dot-purple"></span>
+
+  <div class="faq-intro-column">
+    <p class="faq-eyebrow">GOOD TO KNOW</p>
+    <h2>Questions<br>deserve clear<br>answers.</h2>
+    <p class="faq-intro-text">
+      Clarivy provides clear, supportive guidance to help you understand what an image might show—and what to do next. You are not alone.
+    </p>
+
+
+    <div class="faq-book-wrap" aria-hidden="true">
+      <span class="book-star star-one">✦</span>
+      <span class="book-star star-two">✦</span>
+      <div class="faq-book">
+        <div class="book-page page-left">
+          <span class="book-question">?</span>
+          <span class="page-sparkle small-sparkle-one">✦</span>
+          <span class="page-sparkle small-sparkle-two">✦</span>
+        </div>
+        <div class="book-page page-right">
+          <span class="page-line"></span>
+          <span class="page-line short-line"></span>
+          <span class="page-line"></span>
+          <span class="book-leaf">❋</span>
+        </div>
+        <span class="book-spine"></span>
+        <span class="book-ribbon"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-list-column">
+    <article class="faq-item is-open">
+      <button class="faq-question" type="button" aria-expanded="true" aria-controls="answer-1">
+        <span>Can Clarivy tell me with 100% certainty if an image is AI-generated?</span>
+        <span class="faq-toggle" aria-hidden="true">−</span>
+      </button>
+      <div class="faq-answer" id="answer-1" role="region">
+        <p>No. Clarivy highlights possible visual signals and gives guidance; it is not a final forensic decision.</p>
+      </div>
+    </article>
+
+    <article class="faq-item">
+      <button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-2">
+        <span>Does Clarivy save my image?</span>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-answer" id="answer-2" role="region">
+        <p>The beginner prototype is designed to keep your image in the browser whenever possible. You should always read the project privacy note before uploading sensitive media.</p>
+      </div>
+    </article>
+
+    <article class="faq-item">
+      <button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-3">
+        <span>What should I do if something feels wrong?</span>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-answer" id="answer-3" role="region">
+        <p>Save the original image and any screenshots, avoid sharing the media further, and use the Clarivy Support Kit to prepare calm next steps.</p>
+      </div>
+    </article>
+
+    <article class="faq-item">
+      <button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-4">
+        <span>Who is Clarivy for?</span>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-answer" id="answer-4" role="region">
+        <p>Clarivy is for anyone who wants a clearer way to review a suspicious image, understand possible signals, and explore safer options.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="clarivy-final-cta" id="final-cta">
+  <div class="cta-panel">
+
+    <span class="paper-star star-blue" aria-hidden="true">✦</span>
+    <span class="paper-star star-lavender" aria-hidden="true">✦</span>
+    <span class="tiny-dot dot-one" aria-hidden="true"></span>
+    <span class="tiny-dot dot-two" aria-hidden="true"></span>
+
+    <p class="cta-eyebrow">A CLEARER NEXT STEP</p>
+    <h2>Pause. Check. Move forward with clarity.</h2>
+    <p class="cta-description">
+      Upload a suspicious image when you are ready. Clarivy will help you review the signals and choose a calmer next step.
+    </p>
+
+    <a class="cta-button" href="#check-image" id="final-cta-button">
+      <span>Check an image</span>
+      <span class="button-arrow">→</span>
+    </a>
+
+    <span class="cta-arrow-decoration" aria-hidden="true">↙</span>
+
+    <p class="cta-trust-line">
+      <span>Private in your browser</span>
+      <b>·</b>
+      <span>Guidance, not a final verdict</span>
+    </p>
+  </div>
+
+  
+  <div class="footer-colour-bridge" aria-hidden="true"></div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<footer class="clarivy-footer" id="footer">
+ 
+  <span class="footer-sparkle sparkle-top-left" aria-hidden="true">✦</span>
+  <span class="footer-sparkle sparkle-top-right" aria-hidden="true">✦</span>
+  <span class="footer-sparkle sparkle-mid" aria-hidden="true">✦</span>
+
+  <div class="footer-layout">
+   
+    <div class="footer-brand-column">
+      <a class="footer-wordmark" href="#top" aria-label="Back to Clarivy home">
+        Clarivy<span class="wordmark-flower">✦</span>
+      </a>
+      <p class="footer-tagline">See clearly. Stay safely.</p>
+      <p class="footer-description">
+        A gentle space to review suspicious images, understand possible signals, and choose a calmer next step.
+      </p>
+
+      <svg class="footer-curve" viewBox="0 0 440 72" fill="none" aria-hidden="true">
+        <path d="M22 47C76 11 104 21 154 39C207 57 252 61 310 31C354 8 389 16 421 32" stroke="rgba(220,236,248,.85)" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M10 40L20 50L29 40L20 30Z" fill="#DCECF8"/>
+        <path d="M392 22L400 31L408 22L400 13Z" fill="#DCECF8"/>
+      </svg>
+    </div>
+
+   
+    <nav class="footer-nav-column" aria-label="Explore Clarivy">
+      <h3>EXPLORE</h3>
+      <a href="#how-it-works">How Clarivy works</a>
+      <a class="active-footer-link" href="#check-image">Image check</a>
+      <a href="#support-kit">Support Kit</a>
+    </nav>
+
+    
+    <nav class="footer-nav-column" aria-label="Clarivy support links">
+      <h3>NEED SUPPORT?</h3>
+      <a href="#support-kit">Evidence checklist</a>
+      <a href="#clarivy-promise">Privacy promise</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+
+
+  <div class="footer-bottom-row">
+    <p>© 2026 Clarivy <span>·</span> Student project <span>·</span> Guidance, not a final forensic verdict</p>
+    <svg class="heart-signal" viewBox="0 0 120 90" fill="none" aria-hidden="true">
+      <path d="M59 66C49 56 19 39 19 21C19 8 34 2 45 11L59 24L73 11C84 2 100 8 100 21C100 39 70 56 59 66Z" stroke="#F9DDE8" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M76 45C87 45 96 53 96 64" stroke="#DCECF8" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M81 53C88 53 91 58 91 64" stroke="#DCECF8" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+  </div>
+</footer>
+
+    <script src="script.js" ></script>
+</body>
+</html>
